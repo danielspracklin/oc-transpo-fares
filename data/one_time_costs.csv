@@ -1,0 +1,12 @@
+item,price,effective_date,changed_after,changed_by,first_seen,last_seen,ended,source_url,note
+photo_id,6.00,1996-01-01,,,1997-04-20,2004-06-11,,https://web.archive.org/web/19970420085648/http://www.octranspo.com:80/fares.html,Adult and senior card; the student card was $4.00
+photo_id,6.25,2004-07-01,,,2004-08-05,2005-04-12,,https://web.archive.org/web/20040805034637/http://www.octranspo.com:80/fares_contentE.htm,
+photo_id,6.50,2005-07-01,,,2005-07-28,2005-10-28,,https://web.archive.org/web/20050728104256/http://www.octranspo.com:80/fares/Fares_Adult.html,
+photo_id,7.00,2005-12-01,,,2005-12-12,2007-05-19,,https://web.archive.org/web/20051212162535/http://www.octranspo.com:80/fares_contentE.htm,
+photo_id,7.25,2007-07-01,,,2007-09-10,2008-05-14,,https://web.archive.org/web/20070910230130/http://www.octranspo.com:80/fares/Adult/Fares_Adult.html,
+photo_id,7.75,2008-07-01,,,2008-07-04,2009-05-07,,https://web.archive.org/web/20080704173035/http://www.octranspo.com/fares/Adult/Fares_Adult.html,
+photo_id,8.25,2009-07-01,,,2009-07-14,2010-04-03,,https://web.archive.org/web/20090714224953/http://octranspo.com:80/fares_contentE.htm,
+photo_id,8.50,2010-03-01,,,2010-07-03,2016-12-28,,https://web.archive.org/web/20100703153854/http://www.octranspo1.com:80/tickets-and-passes/photo_id,Still required for all paper monthly passes in Apr 2016: https://web.archive.org/web/20160406041546/http://octranspo1.com/tickets-and-passes/photo_id
+photo_id,8.75,2017-01-01,,,2016-12-28,2016-12-28,2017-06-30,https://web.archive.org/web/20161228162911/http://www.octranspo.com/fare/fare_process_data,nextPrice in the fare data feed; date from https://web.archive.org/web/20161203012056/http://www.octranspo.com/tickets-and-passes/new_fares_starting_new_years_day. June 2017 was the last month for adult paper passes: https://web.archive.org/web/20170616194456/http://www.octranspo.com/tickets-and-passes/discontinuation_of_paper_passes_and_tickets
+presto_card,6.00,,,2014-07-18,2014-07-18,2023-03-15,,https://web.archive.org/web/20140718073208/http://www.octranspo1.com/tickets-and-passes/tickets_and_cash,First listing of the card's price; a $6 replacement card is mentioned from May 2013: https://web.archive.org/web/20130530125237/http://www.octranspo1.com/tickets-and-passes
+presto_card,4.00,,2023-03-15,2023-09-28,2023-09-28,2026-12-12,,https://web.archive.org/web/20230928051220/https://www.octranspo.com/en/fares/costs/,
