@@ -1,0 +1,37 @@
+product,price,clear_effective,set_effective,set_changed_by,source_url,note
+student_pass,73.25,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+student_pass_express,85.50,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+student_semester,250.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+student_semester_express,290.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+student_annual,650.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+student_annual_express,762.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+senior_pass,36.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+senior_annual,395.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+community_pass,32.00,,2010-03-01,,,"The pass page gives no date; the same site says new transit fares took effect March 1, 2010: https://web.archive.org/web/20100701084119/http://www.octranspo1.com:80/tickets-and-passes/pass_protection_plan"
+community_pass,28.25,,2006-03-01,,,"New pass, available on March 1, 2006, according to OC Transpo's March 2006 fare page"
+student_semester,216.00,,,,,"Not a fare increase: the price now includes $6.25 for pass protection, on top of the earlier $209.75"
+student_semester_express,251.00,,,,,"Not a fare increase: the price now includes $7.00 for pass protection, on top of the earlier $244.00"
+student_pass,76.75,,,,,"From July 1, 2012 the student discount is limited to full-time students aged 13 to 19; it had no age limit before"
+equipass,57.00,,,,,"Usable from April 1, 2017, according to CBC: https://www.cbc.ca/1.4018182"
+student_pass,50.25,,2003-07-01,,,"OC Transpo's June 16, 2003 page says ""New fares on July 1, 2003"": https://web.archive.org/web/20030616090856/http://www.octranspo.com:80/fares_contentE.htm . An April 2003 City report gives this price for the July 1, 2003 fare change: https://www.transitottawa.net/old-docs/transit-services-in-villages-and-rural-areas-review-and-recommended-changes/ . The August 2, 2003 student page still showed the old price, but was probably out of date"
+student_pass_express,59.25,,2003-07-01,,,"OC Transpo's June 16, 2003 page says ""New fares on July 1, 2003"": https://web.archive.org/web/20030616090856/http://www.octranspo.com:80/fares_contentE.htm . An April 2003 City report gives this price for the July 1, 2003 fare change: https://www.transitottawa.net/old-docs/transit-services-in-villages-and-rural-areas-review-and-recommended-changes/ . The August 2, 2003 student page still showed the old price, but was probably out of date"
+student_pass,46.75,,,,,"""Transpass"", valid on regular routes; the ""Unipass"", valid on all routes, is the express row"
+student_pass,47.75,,,,,"""Transpass"", valid on regular routes; the ""Unipass"", valid on all routes, is the express row"
+student_pass_express,56.75,,,,,"""Unipass"", valid on all routes"
+student_annual,459.00,,,2000-09-30,,"""Annual Transpass"", valid on regular routes. Dated by September 2000 because it was sold for the school year"
+student_annual_express,545.00,,,2000-09-30,,"""Annual Unipass"", valid on all routes. Dated by September 2000 because it was sold for the school year"
+student_annual,468.00,,,2001-09-30,,Dated by September 2001: the page gives this as the cost at the beginning of the 2001-2002 school year
+student_annual_express,554.00,,,2001-09-30,,Dated by September 2001: the page gives this as the cost at the beginning of the 2001-2002 school year
+student_annual,482.00,,,2003-09-30,,Dated by September 2003 because the pass was sold for the school year
+student_annual_express,569.00,,,2003-09-30,,Dated by September 2003 because the pass was sold for the school year
+student_semester,221.50,,,,,Includes $6.25 for pass protection
+student_semester,232.25,,,,,Includes $6.25 for pass protection
+student_semester,242.00,,,,,Includes $6.25 for pass protection
+student_semester_express,259.00,,,,,Includes $7.00 for pass protection
+student_semester_express,271.90,,,,,Includes $7.00 for pass protection
+student_semester_express,283.50,,,,,Includes $7.00 for pass protection
+student_semester,250.00,,,,,Includes pass protection; the amount is not stated
+student_semester,255.00,,,,,Includes pass protection; the amount is not stated
+student_semester_express,290.00,,,,,Includes pass protection; the amount is not stated
+student_semester_express,295.00,,,,,Includes pass protection; the amount is not stated
+community_pass,35.00,,2013-01-01,,,Date from the City's 2013 draft budget (Transit user fees table): https://pub-ottawa.escribemeetings.com/filestream.ashx?documentid=34841 . OC Transpo's pages show $32.00 in October 2012 and $35.00 by April 2013

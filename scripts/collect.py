@@ -1,5 +1,5 @@
 """Fetch only the captures needed to bracket every price change on each page.
-Writes data/observations.csv: one row per fetched capture with parsed fares."""
+Writes data/inputs/observations.csv: one row per fetched capture with parsed fares."""
 import csv, json, sys, time
 sys.path.insert(0, "scripts")
 from wb import cdx, snapshot
@@ -46,12 +46,12 @@ for page in PAGES:
     caps = cdx(page); time.sleep(2)
     lo = informative(page, caps, 0, +1); hi = informative(page, caps, len(caps) - 1, -1)
     bisect(page, caps, lo, hi)
-    # also sample every ~12th capture so a change-and-revert can't hide between equal endpoints
+    # also sample every ~12th capture to catch a change that was later reverted (a short one between samples can still be missed)
     for i in range(0, len(caps), 12): obs(page, caps[i])
     bisect_pts = sorted(i for i in range(len(caps)) if (page, caps[i]["timestamp"]) in results)
     for a, b in zip(bisect_pts, bisect_pts[1:]): bisect(page, caps, a, b)
     orig = {c["timestamp"]: c["original"] for c in caps}
-    with open("data/observations.csv", "a", newline="") as f:
+    with open("data/inputs/observations.csv", "a", newline="") as f:
         w = csv.writer(f)
         for (p, ts), d in sorted(results.items()):
             if p == page: w.writerow([p, ts, orig[ts], d.get("effective", "")] + [d.get(k, "") for k in KEYS])

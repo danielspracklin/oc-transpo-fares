@@ -1,0 +1,7 @@
+pass,price,type,first_seen,source_url,note
+student_annual,23.00,optional,2004-08-31,https://web.archive.org/web/20040831074057/http://www.octranspo.com:80/fares/Fares_Students.html,First seen; the same $23 is listed until 2009
+pass_annual,23.00,optional,2005-12-12,https://web.archive.org/web/20051212162535/http://www.octranspo.com:80/fares_contentE.htm,Adult annual pass. Still $23 (+ tax) in June 2011
+student_semester,8.50,optional,2005-12-12,https://web.archive.org/web/20051212162511/http://www.octranspo.com:80/fares/Fares_Students.html,Regular and express
+student_semester,6.25,included,2006-09-01,https://web.archive.org/web/20060901095514/http://www.octranspo.com:80/fares_contentE.htm,Built into the pass price; amount last stated in 2009
+student_semester_express,7.00,included,2006-09-01,https://web.archive.org/web/20060901095514/http://www.octranspo.com:80/fares_contentE.htm,Built into the pass price; amount last stated in 2009
+senior_annual,0.00,included,2010-07-03,https://web.archive.org/web/20100703024250/http://www.octranspo1.com:80/tickets-and-passes/passes,"""Included at no extra cost"""

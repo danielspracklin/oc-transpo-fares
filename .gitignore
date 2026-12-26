@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 Rplots.pdf
 data/gaps.csv
+data/gaps_reduced.csv
