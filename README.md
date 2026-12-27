@@ -2,7 +2,7 @@
 
 This repo gathers OC Transpo fares since 1996, including cash, tickets, Presto, monthly passes, and annual passes. It covers the following user groups: adults, students, youth, seniors, low-income riders, and U-Pass.
 
-Every fare is explicitly sourced, typically to the Internet Archive. I independently reviewed the fares and dates against the source pages. In some cases I made assumptions based on contextual information, like when the school year starts, or whether an OC Transpo page might have been updated after the fact.
+Every fare is explicitly sourced, nearly always to an OC Transpo page archived by the Internet Archive. I independently reviewed the fares and dates against these sources. In some cases I made assumptions based on contextual information, like when the school year starts, or whether an OC Transpo page might have been updated after the fact. Where I could find one, I also link an official City of Ottawa document that corroborates the fare, and I independently reviewed a sample of these documents for accuracy.
 
 The repo is on GitLab at https://gitlab.com/danielspracklin/oc-transpo-fares. A copy is mirrored at https://github.com/danielspracklin/oc-transpo-fares. Please open issues on GitLab.
 
@@ -30,8 +30,9 @@ The other files in `data/` are supporting tables, and you likely won't need them
 
 ### Data gaps
 
-- There are some data gaps in 2000 that I haven't yet been able to fill.
-- Internet Archive snapshots of the main fare pages from May 2016 to 2018 don't include prices, although the U-Pass pages do. For other fares, I used the archived data feed and the City of Ottawa's 2018 draft transit budget instead. I could confirm the 2018 prices using a May 2019 OC Transpo snapshot.
+- There are some gaps in 2000 that I haven't yet been able to fill.
+- Internet Archive snapshots of the main fare pages from May 2016 to 2018 don't include prices. For that period, I mostly used the archived data feed and the City of Ottawa's 2018 draft transit budget instead. I could confirm the 2018 prices using a May 2019 OC Transpo snapshot.
+- 101 prices don't yet have an official City of Ottawa document as a second source.
 
 ### U-Pass
 
@@ -81,6 +82,10 @@ All prices are in Canadian dollars. Dates are `YYYY-MM-DD` and months are `YYYY-
 | `source_url` | The webpage the fare comes from |
 | `source_type` | `wayback_page` (archived page), `wayback_json` (archived fare data feed) or `city_document` (City of Ottawa budget) |
 | `note` | Claude-generated caveats and supporting links |
+| `city_source_url` | A City of Ottawa document that gives the same price, other than the one in `source_url`. Blank if I didn't find one |
+| `city_source_type` | `approved` (Council approved the price, or the Transit Commission did, for the 2000 fares), `recommended` (the Transit Commission recommended the price, but I didn't find Council's approval) or `listed` (a City document gives it as an existing price) |
+| `city_approval_url` | For `approved` prices, the minutes that record the vote. These often don't print the price itself. Blank for the 2012 U-Pass, because those minutes are missing and a later staff report describes the approval |
+| `city_source_note` | Claude-generated description of what the City document shows. For seven prices without a document, it gives the average increase that Council approved |
 
 | Product | Meaning |
 |---|---|
@@ -215,6 +220,16 @@ Caveats and corrections applied to `fares.csv`.
 | `set_effective` | If filled in, replaces the effective date |
 | `source_url` | If filled in, replaces the source with a clearer one |
 | `note` | Text added to `note` in `fares.csv` |
+
+### `data/inputs/city_sources.csv`
+
+The City documents added to `fares.csv` and `fares_reduced.csv`.
+
+| Column | Meaning |
+|---|---|
+| `product`, `price` | The row to add the document to |
+| `date` | That row's `effective_date`, or `changed_by` if `effective_date` is blank |
+| `city_source_url`, `city_source_type`, `city_approval_url`, `city_source_note` | As in `fares.csv` |
 
 ### `data/inputs/*_reduced.csv`
 

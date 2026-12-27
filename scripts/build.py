@@ -95,6 +95,13 @@ for n in csv.DictReader(open(f"data/inputs/notes{SET}.csv")):
             if n["clear_effective"] and r["effective_date"]:
                 prev = [x for x in out if x["product"] == r["product"] and x["first_seen"] < r["first_seen"]]
                 r["changed_after"], r["changed_by"], r["effective_date"] = prev[-1]["last_seen"] if prev else "", r["first_seen"], ""
+# a City document that gives the same price, matched on product, price and date
+city = {(r["product"], r["price"], r["date"]): r for r in csv.DictReader(open("data/inputs/city_sources.csv"))}
+for r in out:
+    c = city.pop((r["product"], r["price"], r["effective_date"] or r["changed_by"]), {})
+    r.update({k: c.get(k, "") for k in ("city_source_url", "city_source_type", "city_approval_url", "city_source_note")})
+if left := [k for k in city if k[0] in PRODUCTS]:
+    sys.exit(f"city_sources.csv rows that match no price: {left}")
 with open(f"data/fares{SET}.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
 for r in out:
