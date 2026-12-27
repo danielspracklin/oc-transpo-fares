@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+type: dataset
+title: OC Transpo fares, 1996–2026
+abstract: >-
+  Fares for OC Transpo (Ottawa, Canada) since 1996, including cash, tickets,
+  Presto, monthly passes, and annual passes, for adults, students, youth,
+  seniors, low-income riders, and U-Pass holders. Every fare is explicitly
+  sourced, typically to the Internet Archive.
+authors:
+  - family-names: Spracklin
+    given-names: Daniel
+    orcid: https://orcid.org/0009-0000-7965-2754
+date-released: 2026-12-26
+license: CC-BY-4.0
+repository-code: https://gitlab.com/danielspracklin/oc-transpo-fares
+keywords:
+  - OC Transpo
+  - Ottawa
+  - public transit
+  - transit fares
