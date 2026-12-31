@@ -1,5 +1,7 @@
 # OC Transpo fares, 1996 to 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837231.svg)](https://doi.org/10.5281/zenodo.25837231)
+
 This repo gathers OC Transpo fares since 1996, including cash, tickets, Presto, monthly passes, and annual passes. It covers the following user groups: adults, students, youth, seniors, low-income riders, and U-Pass.
 
 Every fare is explicitly sourced, nearly always to an OC Transpo page archived by the Internet Archive. I independently reviewed the fares and dates against these sources. In some cases I made assumptions based on contextual information, like when the school year starts, or whether an OC Transpo page might have been updated after the fact. Where I could find one, I also link an official City of Ottawa document that corroborates the fare, and I independently reviewed a sample of these documents for accuracy.
@@ -48,6 +50,10 @@ python3 scripts/build.py reduced   # fares_reduced.csv
 python3 scripts/panel.py           # monthly.csv and monthly_reduced.csv
 python3 scripts/annual.py          # annual.csv
 ```
+
+## How to cite
+
+Spracklin, D. (2026). *OC Transpo fares, 1996–2026* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25837231
 
 ## Credits
 
